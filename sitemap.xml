@@ -14,7 +14,7 @@
 
 
 
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-04</lastmod>
 
 
 
@@ -2425,6 +2425,12 @@
   <url>
     <loc>https://tengyulaw.tw/article-105.html</loc>
     <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tengyulaw.tw/article-106.html</loc>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
