@@ -5,24 +5,24 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#2d0f0f">
   <title>車禍和解金試算器｜慰撫金、醫療費、薪資與肇責計算｜鄧宇律師</title>
-  <meta name="description" content="免費車禍和解金試算器。輸入傷勢、醫療費、薪資損失、看護費、車損、保險與肇責，參考2,600筆法院判決評估慰撫金，產生求償明細PDF。">
+  <meta name="description" content="免費車禍和解金試算器。輸入傷勢、醫療費、薪資損失、看護費、車損、保險與肇責，參考逾3,000筆有效分級樣本評估慰撫金，產生求償明細PDF。">
   <link rel="canonical" href="https://tengyulaw.tw/calculator/">
   <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="zh_TW">
   <meta property="og:site_name" content="鄧宇律師">
-  <meta property="og:title" content="車禍和解金試算器｜比對2,600筆判決評估慰撫金">
+  <meta property="og:title" content="車禍和解金試算器｜比對逾3,000筆有效分級樣本評估慰撫金">
   <meta property="og:description" content="查看同類傷勢的法院判決與慰撫金分布，再整理醫療費、薪資、看護、車損、保險與肇責，免費產生完整求償明細。">
   <meta property="og:url" content="https://tengyulaw.tw/calculator/">
   <meta property="og:image" content="https://tengyulaw.tw/images/calculator-share-v2.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="車禍和解金試算器｜比對2,600筆真實判決與同類傷勢慰撫金分布">
+  <meta property="og:image:alt" content="車禍和解金試算器｜比對逾3,000筆有效分級樣本與同類傷勢慰撫金分布">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="車禍和解金試算器｜比對2,600筆判決評估慰撫金">
+  <meta name="twitter:title" content="車禍和解金試算器｜比對逾3,000筆有效分級樣本評估慰撫金">
   <meta name="twitter:description" content="查看同類傷勢慰撫金分布，免費產生完整車禍求償明細。">
   <meta name="twitter:image" content="https://tengyulaw.tw/images/calculator-share-v2.png">
-  <meta name="twitter:image:alt" content="車禍和解金試算器｜比對2,600筆真實判決與同類傷勢慰撫金分布">
+  <meta name="twitter:image:alt" content="車禍和解金試算器｜比對逾3,000筆有效分級樣本與同類傷勢慰撫金分布">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-V3DT3RWBJP"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -668,14 +668,14 @@
     <div>
       <p class="eyebrow">免費線上評估工具</p>
       <h1>車禍和解金<span class="hero-title-break">試算器</span></h1>
-      <p class="hero-lead">輸入傷勢、費用、保險與肇責，參考2,600筆判決，免費產生求償明細。</p>
+      <p class="hero-lead">輸入傷勢、費用、保險與肇責，參考逾3,000筆有效分級樣本，免費產生求償明細。</p>
       <div class="hero-actions">
         <a class="button button-primary" href="#calculator" data-tool-start>開始試算</a>
         <a class="button button-secondary" href="#how-it-works">了解計算方式</a>
       </div>
     </div>
     <aside class="hero-facts" aria-label="工具重點">
-      <div class="fact"><strong>2,600+</strong><span>真實車禍判決參考</span></div>
+      <div class="fact"><strong>3,000+</strong><span>有效分級樣本參考</span></div>
       <div class="fact"><strong>免費</strong><span>不用登入即可使用</span></div>
       <div class="fact"><strong>PDF</strong><span>整理求償明細下載</span></div>
     </aside>
@@ -696,7 +696,7 @@
             <div>
               <div class="loading-mark" aria-hidden="true"></div>
               <strong>正在載入評估工具</strong><br>
-              Render服務剛喚醒時可能需要多等幾秒。
+              正在載入判決資料，請稍候。
             </div>
           </div>
           <iframe
@@ -950,8 +950,29 @@
           trackToolEvent('line_click', ctaLocation);
         });
       });
+      var toolFullscreen = false;
+      function syncToolFloatingLine() {
+        if (!floatingLine) return;
+        var bounds = shell.getBoundingClientRect();
+        var hidden = toolFullscreen && bounds.bottom > 0 && bounds.top < window.innerHeight;
+        floatingLine.style.visibility = hidden ? 'hidden' : '';
+        floatingLine.style.pointerEvents = hidden ? 'none' : '';
+        floatingLine.tabIndex = hidden ? -1 : 0;
+        if (hidden) floatingLine.setAttribute('aria-hidden', 'true');
+        else floatingLine.removeAttribute('aria-hidden');
+      }
+      window.addEventListener('scroll', syncToolFloatingLine, {passive: true});
+      window.addEventListener('resize', syncToolFloatingLine);
+      frame.addEventListener('load', function () { toolFullscreen = false; syncToolFloatingLine(); });
       window.addEventListener('message', function (event) {
         if (event.origin !== 'https://tool.tengyulaw.tw' || !event.data || event.data.source !== 'tengyulaw_tool') return;
+        if (event.data.event === 'grid_fullscreen') {
+          if (event.source === frame.contentWindow && typeof event.data.active === 'boolean') {
+            toolFullscreen = event.data.active;
+            syncToolFloatingLine();
+          }
+          return;
+        }
         if (event.data.event === 'tool_start') markToolStarted();
         if (event.data.event === 'tool_complete' && !toolCompleted) {
           toolCompleted = true;
