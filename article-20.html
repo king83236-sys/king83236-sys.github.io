@@ -44,103 +44,38 @@
   gtag('js', new Date());
   gtag('config', 'G-V3DT3RWBJP');
 </script>
-<style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", sans-serif; background: #F5F3EE; color: #1A1A1A; line-height: 1.8; }
-  nav { background: #2D0F0F; padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; position: sticky; top: 0; z-index: 100; }
-  .nav-brand { color: #D4786A; font-weight: 800; font-size: 1rem; text-decoration: none; }
-  .nav-links a { color: rgba(255,255,255,0.7); text-decoration: none; margin-left: 20px; font-size: 0.88rem; }
-  .nav-links a:hover { color: #D4786A; }
 
-  .article-hero { background: linear-gradient(135deg, #2D0F0F 0%, #4A1A1A 100%); padding: 48px 24px 40px; }
-  .article-tag { display: inline-block; background: rgba(212,120,106,0.2); color: #D4786A; font-size: 0.75rem; font-weight: 700; padding: 3px 12px; border-radius: 20px; border: 1px solid rgba(212,120,106,0.4); margin-bottom: 16px; }
-  .article-hero h1 { font-size: 1.6rem; font-weight: 900; color: #FFFFFF; line-height: 1.3; max-width: 700px; margin-bottom: 12px; }
-  .article-meta { font-size: 0.8rem; color: rgba(255,255,255,0.4); }
-
-  .article-wrap { max-width: 740px; margin: 32px auto; padding: 0 24px; }
-  .article-body { background: #FFFFFF; border-radius: 12px; padding: 40px; box-shadow: 0 2px 16px rgba(0,0,0,0.07); }
-
-  .article-body p { font-size: 0.97rem; color: #333; line-height: 1.95; margin-bottom: 16px; }
-  .article-body h2 { font-size: 1.1rem; font-weight: 900; color: #2D0F0F; margin: 36px 0 14px; padding-left: 14px; border-left: 4px solid #C85A50; }
-  .article-body h2:first-child { margin-top: 0; }
-  .article-body h3 { font-size: 0.97rem; font-weight: 800; color: #1A1A1A; margin: 24px 0 10px; }
-
-  .hl-dark { color: #2D0F0F; font-weight: 800; }
-
-  .divider { border: none; border-top: 1px solid #F0ECE4; margin: 32px 0; }
-
-  /* 判決表格 */
-  .verdict-table-wrap { overflow-x: auto; margin: 20px 0 0; }
-  .verdict-table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
-  .verdict-table th { padding: 10px 12px; text-align: left; font-weight: 700; font-size: 0.78rem; color: #888; border-bottom: 1px solid #D8D0C8; white-space: nowrap; }
-  .verdict-table td { padding: 10px 12px; border-bottom: 0.5px solid #F0ECE4; vertical-align: top; color: #333; line-height: 1.7; }
-  .verdict-table tr:last-child td { border-bottom: none; }
-  .verdict-table tr.hl-row td { background: #FFF8E1; }
-  .v-num { font-size: 0.78rem; color: #AAA; font-weight: 700; white-space: nowrap; }
-  .v-note { font-size: 0.78rem; color: #888; margin-top: 4px; }
-  .v-amt { font-weight: 800; white-space: nowrap; color: #2D0F0F; text-align: right; }
-  .table-caption { font-size: 0.75rem; color: #AAA; margin-top: 10px; line-height: 1.7; }
-
-  /* 判決引用框 */
-  .quote-box { background: #F8F9FA; border-left: 4px solid #6C757D; border-radius: 0 8px 8px 0; padding: 14px 18px; margin: 16px 0 24px; font-size: 0.9rem; color: #495057; line-height: 1.8; font-style: normal; }
-  .quote-box strong { display: block; margin-bottom: 6px; font-size: 0.85rem; color: #6C757D; letter-spacing: 1px; }
-  .em { display: inline; font-weight: 800; color: #2D0F0F; }
-  .calc-box { background: #FFF8E1; border: 1px dashed #D4786A; border-radius: 8px; padding: 16px; margin: 20px 0; text-align: center; font-size: 1.1rem; font-weight: 800; color: #C62828; letter-spacing: 1px; }
-
-  /* 提示框 */
-  .warn-box { background: #FFEBEE; border-left: 4px solid #C62828; border-radius: 0 8px 8px 0; padding: 14px 18px; margin: 20px 0; font-size: 0.9rem; color: #7A1010; line-height: 1.8; }
-  .warn-box strong { display: block; margin-bottom: 6px; font-size: 0.95rem; }
-
-  /* 內文連結 */
-  .article-body a { color: #C85A50; text-decoration: underline; }
-  .article-body a:hover { color: #A84840; }
-  .article-body .cta-btn { color: #FFFFFF; text-decoration: none; }
-  .article-body .cta-btn:hover { color: #FFFFFF; }
-
-  /* CTA */
-  .cta-box { background: linear-gradient(135deg, #2D0F0F, #4A1A1A); border-radius: 12px; padding: 28px 24px; text-align: center; margin: 36px 0 0; }
-  .cta-box h3 { color: #FFFFFF; font-size: 1.05rem; font-weight: 800; margin-bottom: 8px; }
-  .cta-box p { color: rgba(255,255,255,0.6); font-size: 0.88rem; margin-bottom: 20px; line-height: 1.7; }
-  .cta-buttons { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
-  .cta-btn { display: inline-block; background: #C85A50; color: #FFFFFF; font-size: 0.9rem; font-weight: 700; padding: 12px 24px; border-radius: 6px; text-decoration: none; }
-  .cta-btn.line { background: #06C755; }
-
-  .disclaimer { font-size: 0.78rem; color: #AAA; margin-top: 28px; padding-top: 16px; border-top: 1px solid #E8E0D0; line-height: 1.8; }
-
-  footer { background: #1A1A1A; padding: 20px 24px; text-align: center; }
-  footer p { font-size: 0.78rem; color: rgba(255,255,255,0.3); line-height: 1.8; }
-  footer a { color: #D4786A; text-decoration: none; }
-
-  @media (max-width: 640px) {
-    .article-hero h1 { font-size: 1.3rem; }
-    .article-body { padding: 24px 16px; }
-    .cta-buttons { flex-direction: column; align-items: center; }
-    .verdict-table { font-size: 0.78rem; }
-    .verdict-table th, .verdict-table td { padding: 8px 10px; }
-  }
-
-  .line-float { position: fixed; bottom: 28px; right: 20px; z-index: 999; text-align: center; }
-  .line-float a { display: block; width: 60px; height: 60px; border-radius: 14px; overflow: hidden; box-shadow: 0 4px 16px rgba(0,0,0,0.2); transition: transform 0.2s; margin: 0 auto; }
-  .line-float a:hover { transform: scale(1.08); }
-  .line-float img { width: 60px; height: 60px; display: block; }
-  .line-float-label { font-size: 0.68rem; font-weight: 700; color: #333; margin-top: 5px; background: rgba(255,255,255,0.9); border-radius: 6px; padding: 2px 6px; white-space: nowrap; box-shadow: 0 1px 4px rgba(0,0,0,0.1); }
-</style>
   <script src="/line-tracking.js" defer></script>
-  <style>
-    .inline-cta{display:flex;align-items:center;justify-content:space-between;gap:22px;margin:28px 0 44px;padding:22px 24px;background:#4B1717;color:#fff;border-radius:10px}
-    .inline-cta-copy{min-width:0}.inline-cta h2{margin:0 0 5px;padding:0;border:0;color:#fff;font-size:1.25rem;line-height:1.45}.inline-cta p{margin:0;color:#eadfda;font-size:.92rem;line-height:1.7}
-    .inline-cta .cta-actions{display:flex;flex:0 0 auto;flex-wrap:wrap;gap:10px}.inline-cta .btn{display:inline-block;background:#fff;color:#2D0F0F!important;text-decoration:none;font-weight:900;padding:13px 22px;border-radius:7px;margin:0;text-align:center;white-space:nowrap}
-    @media(max-width:680px){.inline-cta{align-items:stretch;flex-direction:column;padding:20px}.inline-cta .cta-actions{flex-direction:column}.inline-cta .btn{white-space:normal}}
-  </style>
-  <style>
-    /* Responsive inline CTA: wrap by available content width, not viewport width alone. */
-    .inline-cta{flex-wrap:wrap}
-    .inline-cta-copy{flex:1 1 280px}
-    .inline-cta .cta-actions{display:flex;flex:1 1 400px;min-width:0;flex-wrap:wrap;gap:10px}
-    .inline-cta .cta-actions .btn{flex:1 1 190px;white-space:normal;margin:0;text-align:center}
-    @media(max-width:680px){.inline-cta-copy{flex-basis:100%}.inline-cta .cta-actions{flex-basis:100%;flex-direction:column}.inline-cta .cta-actions .btn{width:100%}}
-  </style>
-  <style>
+
+
+
+
+
+
+
+
+<style>
+    :root{--ink:#231815;--wine:#4b1717;--wine2:#2d0f0f;--rose:#d4786a;--paper:#f7f2ea;--line:#dfd5c8;--muted:#736963;--green:#315d52}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;line-height:1.85}a{color:var(--wine)}a:focus-visible{outline:3px solid var(--rose);outline-offset:3px}.skip-link{position:fixed;left:12px;top:-80px;z-index:999;padding:9px 13px;background:#fff;color:var(--wine);border-radius:7px}.skip-link:focus{top:12px}
+    .nav{position:sticky;top:0;z-index:100;background:rgba(45,15,15,.97);border-bottom:1px solid rgba(255,255,255,.12);color:#fff}.nav-inner{width:min(1040px,calc(100% - 40px));min-height:68px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:28px}.brand{display:flex;flex-direction:column;gap:1px;color:#f3b0a5;text-decoration:none;white-space:nowrap;line-height:1.2;letter-spacing:.06em}.brand-name{font-weight:900}.brand-firm{color:rgba(255,255,255,.7);font-size:.68rem;font-weight:650;letter-spacing:.08em}.nav-links{display:flex;align-items:center;gap:18px}.nav-links>a{color:rgba(255,255,255,.82);font-size:.9rem;font-weight:650;text-decoration:none;white-space:nowrap}.nav-links>a:hover{color:#f3b0a5}.nav-phone{font-variant-numeric:tabular-nums}.nav-social{display:flex;align-items:center;gap:6px}.nav-social-link{display:grid;width:34px;height:34px;place-items:center;border:1px solid rgba(243,176,165,.28);border-radius:10px}.nav-social-link:hover{border-color:rgba(243,176,165,.72);background:rgba(243,176,165,.08)}.nav-social-link img{display:block;width:17px;height:17px}.nav-tools{position:relative}.nav-tools-trigger{display:inline-flex;min-height:38px;align-items:center;gap:7px;padding:0;border:0;background:transparent;color:rgba(255,255,255,.82);font:inherit;font-size:.9rem;font-weight:650;cursor:pointer}.nav-tools-trigger::after{content:"";width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform 150ms ease-out}.nav-tools:hover .nav-tools-trigger,.nav-tools:focus-within .nav-tools-trigger,.nav-tools.is-open .nav-tools-trigger{color:#f3b0a5}.nav-tools:hover .nav-tools-trigger::after,.nav-tools:focus-within .nav-tools-trigger::after,.nav-tools.is-open .nav-tools-trigger::after{transform:translateY(2px) rotate(225deg)}.nav-tools-menu{position:absolute;top:100%;left:-18px;width:310px;padding:10px;border:1px solid rgba(243,176,165,.24);border-radius:12px;background:#2d0f0f;box-shadow:0 8px 8px rgba(20,8,8,.18);opacity:0;visibility:hidden;transform:translateY(6px);transition:opacity 150ms ease-out,visibility 150ms ease-out,transform 150ms ease-out}.nav-tools:hover .nav-tools-menu,.nav-tools:focus-within .nav-tools-menu,.nav-tools.is-open .nav-tools-menu{opacity:1;visibility:visible;transform:translateY(0)}.nav-tools-menu a{display:block;padding:11px 12px;border-radius:8px;color:#fff;text-decoration:none}.nav-tools-menu a:hover,.nav-tools-menu a:focus-visible{background:rgba(243,176,165,.1)}.nav-tools-menu strong{display:block;font-size:.88rem}.nav-tools-menu span{display:block;margin-top:2px;color:rgba(255,255,255,.62);font-size:.75rem;line-height:1.5}
+    .hero{background:linear-gradient(145deg,#2d0f0f,#5a2020);color:#fff}.hero-inner{max-width:920px;margin:auto;padding:62px 22px 58px}.eyebrow{margin:0;color:#e3a196;font-weight:800;letter-spacing:.13em;font-size:.82rem}.hero h1,h2{font-family:"Noto Serif TC","PMingLiU",serif}.hero h1{max-width:900px;margin:14px 0 18px;font-size:clamp(2rem,5vw,3.15rem);line-height:1.28;text-wrap:balance}.dek{max-width:820px;margin:0;color:#eadfda;font-size:1.08rem}.hero-hook{display:block;margin-top:12px;color:#f3b0a5;font-weight:850}.meta{margin-top:22px;color:#cdbdb7;font-size:.86rem}
+    main{max-width:860px;margin:auto;padding:44px 22px 80px}.lead{font-size:1.08rem}.answer{margin:22px 0;padding:19px 21px;background:#e9f1ed;border:1px solid #c9dbd2;border-left:5px solid var(--green);border-radius:8px;color:#304c44}.answer strong{display:block;color:var(--green);margin-bottom:5px}h2{margin:48px 0 18px;padding-bottom:9px;border-bottom:2px solid var(--wine);font-size:1.55rem;line-height:1.45;text-wrap:balance}h3{margin:28px 0 8px;color:var(--wine);font-size:1.13rem}p{margin:0 0 17px}.toc{margin:30px 0 38px;padding:22px 24px;background:#fff;border:1px solid var(--line);border-top:5px solid var(--wine);border-radius:10px}.toc strong{display:block;margin-bottom:9px;color:var(--wine)}.toc ol{margin:0;padding-left:1.35rem;columns:2;column-gap:34px}.toc li{margin:5px 0;break-inside:avoid}.toc a{text-decoration:none}.table-wrap{max-width:100%;overflow-x:auto;margin:22px 0;border:1px solid var(--line);border-radius:10px;background:#fff}.claim-table{width:100%;min-width:760px;border-collapse:collapse}.claim-table th,.claim-table td{padding:14px 15px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}.claim-table th{background:#efe4dc;color:var(--wine2);font-size:.9rem}.claim-table tr:last-child td{border-bottom:0}.claim-table strong{color:var(--wine)}.checklist{margin:20px 0;padding:18px 22px;background:#fff;border:1px solid var(--line);border-radius:10px}.checklist li{margin:7px 0}.steps{counter-reset:claim-step;display:grid;gap:12px;margin:22px 0}.step{position:relative;padding:18px 20px 18px 62px;background:#fff;border:1px solid var(--line);border-radius:10px}.step::before{counter-increment:claim-step;content:counter(claim-step);position:absolute;left:19px;top:18px;display:grid;width:29px;height:29px;place-items:center;border-radius:50%;background:var(--wine);color:#fff;font-weight:900}.step strong{display:block;color:var(--wine);margin-bottom:3px}.inline-reading{margin:20px 0;padding:19px 21px;background:#fff;border:1px solid var(--line);border-left:5px solid var(--rose);border-radius:9px}.inline-reading a{display:block;font-weight:900;text-decoration-thickness:1.5px;text-underline-offset:3px}.inline-reading p{margin:7px 0 0;color:var(--muted)}.law-note{margin:24px 0;padding:19px 21px;background:#f2e6dd;border:1px solid #dec8ba;border-radius:9px}.law-note strong{color:var(--wine)}.tool-prompt{display:flex;align-items:center;justify-content:space-between;gap:22px;margin:24px 0;padding:20px 21px;background:#fff;border:1px solid var(--line);border-left:5px solid var(--wine);border-radius:9px}.tool-prompt strong{display:block;color:var(--wine);margin-bottom:3px}.tool-prompt span{display:block;color:var(--muted);font-size:.92rem}.tool-button{display:flex;min-height:46px;align-items:center;justify-content:center;flex:0 0 auto;padding:11px 17px;background:var(--wine);color:#fff!important;border-radius:7px;text-align:center;text-decoration:none;font-weight:900}.cta{margin:48px 0 32px;padding:25px;background:var(--wine2);color:#fff;border-radius:11px}.cta h2{margin:0 0 8px;padding:0;border:0;color:#fff;font-size:1.25rem}.cta p{margin:0 0 14px;color:#eadfda}.cta-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.btn{display:flex;min-height:48px;align-items:center;justify-content:center;padding:12px 18px;background:#fff;color:#2d0f0f!important;border-radius:7px;text-align:center;text-decoration:none;font-weight:900}.faq-list{display:grid;gap:12px}.faq-item{background:#fff;border:1px solid var(--line);border-radius:9px;overflow:hidden}.faq-item summary{position:relative;cursor:pointer;list-style:none;padding:17px 50px 17px 19px;color:var(--wine);font-weight:800;line-height:1.55}.faq-item summary::-webkit-details-marker{display:none}.faq-item summary::after{content:"＋";position:absolute;right:18px;top:50%;transform:translateY(-50%);font-size:1.25rem;color:var(--rose)}.faq-item[open] summary::after{content:"－"}.faq-answer{padding:0 19px 17px;border-top:1px solid var(--line)}.faq-answer p{margin:13px 0 0}.related-heading{margin:42px 0 16px!important;padding:3px 0 3px 14px!important;border:0!important;border-left:4px solid #c85a50!important;color:#2d0f0f!important;font-size:1.18rem!important}.related-articles{display:grid;gap:12px;margin:0;padding:0;list-style:none}.related-articles a{display:block;padding:17px 19px;background:#fff;border:1px solid var(--line);border-radius:9px;text-decoration:none}.related-articles strong{display:block;color:var(--wine);font-size:1rem}.related-articles span{display:block;margin-top:4px;color:var(--muted);font-size:.9rem}.disclaimer{margin-top:28px;color:var(--muted);font-size:.82rem}
+    .footer{padding:28px 20px;background:#1f0d0d;color:#cdbdb7;font-size:.83rem}.footer-inner{width:min(100%,1040px);margin:auto;display:flex;align-items:center;justify-content:space-between;gap:22px}.footer-meta{margin:0;line-height:1.7}.footer-meta a,.footer-phone{color:#f3b0a5}.footer-actions{display:flex;align-items:center;gap:14px;flex-shrink:0}.footer-phone{font-weight:760;text-decoration:none;white-space:nowrap}.footer-social{display:flex;align-items:center;gap:8px}.footer-social a{display:grid;width:40px;height:40px;place-items:center;border:1px solid rgba(243,176,165,.34);border-radius:12px}.footer-social img{display:block;width:20px;height:20px}.tool-float{position:fixed;right:96px;bottom:42px;z-index:20;padding:10px 14px;background:#fff;color:var(--wine);border:1px solid var(--line);border-radius:12px;box-shadow:0 4px 12px rgba(0,0,0,.16);text-align:center;text-decoration:none;font-size:.78rem;font-weight:800}.tool-float strong{display:block;color:var(--rose)}.line-float{position:fixed;right:20px;bottom:28px;z-index:21;text-align:center}.line-float a{display:block;width:60px;height:60px;margin:auto;border-radius:14px;overflow:hidden;box-shadow:0 4px 16px rgba(0,0,0,.2)}.line-float img{display:block;width:60px;height:60px}.line-float-label{margin-top:5px;padding:2px 6px;background:#fff;border-radius:6px;font-size:.68rem;font-weight:700}
+    @media(max-width:760px){.nav-inner{width:min(100% - 30px,1040px);min-height:62px}.nav-links{display:none}.hero-inner{padding:46px 18px}.hero h1{font-size:clamp(1.85rem,8.8vw,2.5rem)}main{padding:34px 17px 72px}.toc ol{columns:1}.tool-prompt{align-items:stretch;flex-direction:column}.tool-button{width:100%}.cta-actions{grid-template-columns:1fr}.footer-inner{align-items:flex-start;flex-direction:column}.footer-actions{width:100%;justify-content:space-between}.tool-float{display:none}.line-float{right:14px;bottom:18px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+    /* Article 103: judgment cards and responsive service card */
+    .cta-actions--single{display:flex;justify-content:center}
+    .cta-actions--single .btn{width:min(100%,390px)}
+    .case-cards{display:grid;gap:18px;margin:26px 0 28px}
+    .case-card{background:#fff;border:1px solid var(--line);border-left:5px solid var(--wine);border-radius:10px;padding:23px 24px;box-shadow:0 3px 12px rgba(45,15,15,.045)}
+    .case-card:nth-child(2){border-left-color:#a4574d}
+    .case-card-label{margin:0 0 8px;color:#975346;font-size:.8rem;font-weight:850;letter-spacing:.045em}
+    .case-card h3{margin:0 0 14px;color:var(--wine);font-size:1.16rem;line-height:1.5}
+    .case-card .case-citation{padding:10px 13px;border-radius:6px;background:#f7f2ea;color:#634a41;font-size:.89rem;line-height:1.65}
+    .case-card .case-citation strong{font-weight:750}
+    .case-card p:last-child{margin-bottom:0}
+    @media(max-width:760px){.case-card{padding:20px 18px}}
+  .case-card{margin:20px 0 30px}.case-card h2{margin:0 0 14px;padding:0;border:0;font-size:1.4rem}.pillar-card{display:block;margin:24px 0 36px;padding:22px;border:1px solid var(--line);border-left:5px solid var(--wine);border-radius:10px;background:#fff;text-decoration:none}.pillar-card span,.pillar-card strong{display:block}.pillar-card .pillar-label{font-size:.8rem;color:var(--muted);font-weight:800}.pillar-card strong{font-size:1.15rem;color:var(--wine);margin:5px 0}.pillar-card .pillar-description{color:var(--muted)}.pillar-card .pillar-action{margin-top:10px;font-weight:800;color:var(--wine)}.pillar-card:hover{border-color:var(--rose)}main [id]{scroll-margin-top:88px}.claim-table{min-width:540px}.claim-table td:last-child{white-space:nowrap;font-weight:800;color:var(--wine)}@media(max-width:760px){.case-card h2{font-size:1.25rem}.pillar-card{padding:18px}}</style>
+<style>
     /* Unified mid-article CTA v2 */
     .inline-cta{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:16px!important;margin:28px 0 44px!important;padding:22px 24px!important;background:#4B1717!important;color:#fff!important;border-radius:10px!important;align-items:initial!important}
     .inline-cta-copy{min-width:0!important}.inline-cta h2{margin:0 0 6px!important;padding:0!important;border:0!important;color:#fff!important;font-size:1.25rem!important;line-height:1.45!important}.inline-cta p{margin:0!important;color:#eadfda!important;font-size:.92rem!important;line-height:1.72!important}
@@ -148,7 +83,7 @@
     .inline-cta .btn{display:flex!important;align-items:center!important;justify-content:center!important;min-width:0!important;min-height:48px!important;margin:0!important;padding:12px 16px!important;border:0!important;border-radius:7px!important;background:#fff!important;color:#2D0F0F!important;text-align:center!important;text-decoration:none!important;font-size:.9rem!important;font-weight:900!important;line-height:1.45!important;white-space:normal!important}
     @media(max-width:600px){.inline-cta{padding:20px!important}.inline-cta .cta-actions{grid-template-columns:1fr!important}}
   </style>
-  <style>
+<style>
     /* Unified related reading list */
     .related-heading{margin:42px 0 16px!important;padding:3px 0 3px 14px!important;border:0!important;border-left:4px solid #C85A50!important;color:#2D0F0F!important;font-size:1.18rem!important;line-height:1.45!important}
     .related-articles{display:block!important;margin:0 0 30px!important;padding-left:1.35rem!important;list-style:disc!important}
@@ -156,18 +91,49 @@
     .related-articles a{display:inline!important;padding:0!important;background:transparent!important;border:0!important;border-radius:0!important;color:#C85A50!important;font-weight:500!important;line-height:1.7!important;text-decoration:underline!important;text-decoration-thickness:1px!important;text-underline-offset:3px!important}
     .related-articles a:hover{color:#8F302B!important;text-decoration-thickness:2px!important}
   </style>
-<style id="article-72-components">
-
-    :root{--ink:#231815;--wine:#4b1717;--wine2:#2d0f0f;--rose:#d4786a;--paper:#f7f2ea;--line:#dfd5c8;--muted:#736963;--green:#315d52}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;line-height:1.85}a{color:var(--wine)}a:focus-visible{outline:3px solid var(--rose);outline-offset:3px}.skip-link{position:fixed;left:12px;top:-80px;z-index:999;padding:9px 13px;background:#fff;color:var(--wine);border-radius:7px}.skip-link:focus{top:12px}
-    .nav{position:sticky;top:0;z-index:100;background:rgba(45,15,15,.97);border-bottom:1px solid rgba(255,255,255,.12);color:#fff}.nav-inner{width:min(1040px,calc(100% - 40px));min-height:68px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:28px}.brand{display:flex;flex-direction:column;gap:1px;color:#f3b0a5;text-decoration:none;white-space:nowrap;line-height:1.2;letter-spacing:.06em}.brand-name{font-weight:900}.brand-firm{color:rgba(255,255,255,.7);font-size:.68rem;font-weight:650;letter-spacing:.08em}.nav-links{display:flex;align-items:center;gap:18px}.nav-links>a{color:rgba(255,255,255,.82);font-size:.9rem;font-weight:650;text-decoration:none;white-space:nowrap}.nav-links>a:hover{color:#f3b0a5}.nav-phone{font-variant-numeric:tabular-nums}.nav-social{display:flex;align-items:center;gap:6px}.nav-social-link{display:grid;width:34px;height:34px;place-items:center;border:1px solid rgba(243,176,165,.28);border-radius:10px}.nav-social-link:hover{border-color:rgba(243,176,165,.72);background:rgba(243,176,165,.08)}.nav-social-link img{display:block;width:17px;height:17px}.nav-tools{position:relative}.nav-tools-trigger{display:inline-flex;min-height:38px;align-items:center;gap:7px;padding:0;border:0;background:transparent;color:rgba(255,255,255,.82);font:inherit;font-size:.9rem;font-weight:650;cursor:pointer}.nav-tools-trigger::after{content:"";width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform 150ms ease-out}.nav-tools:hover .nav-tools-trigger,.nav-tools:focus-within .nav-tools-trigger,.nav-tools.is-open .nav-tools-trigger{color:#f3b0a5}.nav-tools:hover .nav-tools-trigger::after,.nav-tools:focus-within .nav-tools-trigger::after,.nav-tools.is-open .nav-tools-trigger::after{transform:translateY(2px) rotate(225deg)}.nav-tools-menu{position:absolute;top:100%;left:-18px;width:310px;padding:10px;border:1px solid rgba(243,176,165,.24);border-radius:12px;background:#2d0f0f;box-shadow:0 8px 8px rgba(20,8,8,.18);opacity:0;visibility:hidden;transform:translateY(6px);transition:opacity 150ms ease-out,visibility 150ms ease-out,transform 150ms ease-out}.nav-tools:hover .nav-tools-menu,.nav-tools:focus-within .nav-tools-menu,.nav-tools.is-open .nav-tools-menu{opacity:1;visibility:visible;transform:translateY(0)}.nav-tools-menu a{display:block;padding:11px 12px;border-radius:8px;color:#fff;text-decoration:none}.nav-tools-menu a:hover,.nav-tools-menu a:focus-visible{background:rgba(243,176,165,.1)}.nav-tools-menu strong{display:block;font-size:.88rem}.nav-tools-menu span{display:block;margin-top:2px;color:rgba(255,255,255,.62);font-size:.75rem;line-height:1.5}
-    .hero{background:linear-gradient(145deg,#2d0f0f,#5a2020);color:#fff}.hero-inner{max-width:920px;margin:auto;padding:62px 22px 58px}.eyebrow{margin:0;color:#e3a196;font-weight:800;letter-spacing:.13em;font-size:.82rem}.hero h1,h2{font-family:"Noto Serif TC","PMingLiU",serif}.hero h1{max-width:900px;margin:14px 0 18px;font-size:clamp(2rem,5vw,3.15rem);line-height:1.28;text-wrap:balance}.dek{max-width:820px;margin:0;color:#eadfda;font-size:1.08rem}.hero-hook{display:block;margin-top:12px;color:#f3b0a5;font-weight:850}.meta{margin-top:22px;color:#cdbdb7;font-size:.86rem}
-    main{max-width:860px;margin:auto;padding:44px 22px 80px}.lead{font-size:1.08rem}.answer{margin:22px 0;padding:19px 21px;background:#e9f1ed;border:1px solid #c9dbd2;border-left:5px solid var(--green);border-radius:8px;color:#304c44}.answer strong{display:block;color:var(--green);margin-bottom:5px}h2{margin:48px 0 18px;padding-bottom:9px;border-bottom:2px solid var(--wine);font-size:1.55rem;line-height:1.45;text-wrap:balance}h3{margin:28px 0 8px;color:var(--wine);font-size:1.13rem}p{margin:0 0 17px}.toc{margin:30px 0 38px;padding:22px 24px;background:#fff;border:1px solid var(--line);border-top:5px solid var(--wine);border-radius:10px}.toc strong{display:block;margin-bottom:9px;color:var(--wine)}.toc ol{margin:0;padding-left:1.35rem;columns:2;column-gap:34px}.toc li{margin:5px 0;break-inside:avoid}.toc a{text-decoration:none}.checklist{margin:20px 0;padding:18px 22px;background:#fff;border:1px solid var(--line);border-radius:10px}.checklist li{margin:7px 0}.inline-reading{margin:20px 0;padding:19px 21px;background:#fff;border:1px solid var(--line);border-left:5px solid var(--rose);border-radius:9px}.inline-reading strong{display:block;color:var(--wine);margin-bottom:5px}.inline-reading a{font-weight:900;text-decoration-thickness:1.5px;text-underline-offset:3px}.inline-cta,.cta{margin:32px 0;padding:25px;background:var(--wine2);color:#fff;border-radius:11px}.inline-cta h2,.cta h2{margin:0 0 8px;padding:0;border:0;color:#fff;font-size:1.25rem}.inline-cta p,.cta p{margin:0 0 14px;color:#eadfda}.cta{margin-top:48px}.cta-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.btn{display:flex;min-height:48px;align-items:center;justify-content:center;padding:12px 18px;background:#fff;color:#2d0f0f!important;border-radius:7px;text-align:center;text-decoration:none;font-weight:900}.faq-list{display:grid;gap:12px}.faq-item{background:#fff;border:1px solid var(--line);border-radius:9px;overflow:hidden}.faq-item summary{position:relative;cursor:pointer;list-style:none;padding:17px 50px 17px 19px;color:var(--wine);font-weight:800;line-height:1.55}.faq-item summary::-webkit-details-marker{display:none}.faq-item summary::after{content:"＋";position:absolute;right:18px;top:50%;transform:translateY(-50%);font-size:1.25rem;color:var(--rose)}.faq-item[open] summary::after{content:"－"}.faq-item summary:focus-visible{outline:3px solid var(--rose);outline-offset:-3px}.faq-answer{padding:0 19px 17px;border-top:1px solid var(--line)}.faq-answer p{margin:13px 0 0}.related-heading{margin:42px 0 16px!important;padding:3px 0 3px 14px!important;border:0!important;border-left:4px solid #c85a50!important;color:#2d0f0f!important;font-size:1.18rem!important}.related-articles{display:grid;gap:12px;margin:0;padding:0;list-style:none}.related-articles a{display:block;padding:17px 19px;background:#fff;border:1px solid var(--line);border-radius:9px;text-decoration:none}.related-articles strong{display:block;color:var(--wine);font-size:1rem}.related-articles span{display:block;margin-top:4px;color:var(--muted);font-size:.9rem}.disclaimer{margin-top:28px;color:var(--muted);font-size:.82rem}
-    .footer{padding:28px 20px;background:#1f0d0d;color:#cdbdb7;font-size:.83rem}.footer-inner{width:min(100%,1040px);margin:auto;display:flex;align-items:center;justify-content:space-between;gap:22px}.footer-meta{margin:0;line-height:1.7}.footer-meta a,.footer-phone{color:#f3b0a5}.footer-actions{display:flex;align-items:center;gap:14px;flex-shrink:0}.footer-phone{font-weight:760;text-decoration:none;white-space:nowrap}.footer-social{display:flex;align-items:center;gap:8px}.footer-social a{display:grid;width:40px;height:40px;place-items:center;border:1px solid rgba(243,176,165,.34);border-radius:12px}.footer-social img{display:block;width:20px;height:20px}.tool-float{position:fixed;right:96px;bottom:42px;z-index:20;padding:10px 14px;background:#fff;color:var(--wine);border:1px solid var(--line);border-radius:12px;box-shadow:0 4px 12px rgba(0,0,0,.16);text-align:center;text-decoration:none;font-size:.78rem;font-weight:800}.tool-float strong{display:block;color:var(--rose)}.line-float{position:fixed;right:20px;bottom:28px;z-index:21;text-align:center}.line-float a{display:block;width:60px;height:60px;margin:auto;border-radius:14px;overflow:hidden;box-shadow:0 4px 16px rgba(0,0,0,.2)}.line-float img{display:block;width:60px;height:60px}.line-float-label{margin-top:5px;padding:2px 6px;background:#fff;border-radius:6px;font-size:.68rem;font-weight:700}
-    @media(max-width:760px){.nav-inner{width:min(100% - 30px,1040px);min-height:62px}.nav-links{display:none}.hero-inner{padding:46px 18px}.hero h1{font-size:clamp(1.85rem,8.8vw,2.5rem)}main{padding:36px 18px 70px}.toc ol{columns:1}.cta-actions{grid-template-columns:1fr}.footer-inner{flex-direction:column;text-align:center;gap:18px}.footer-actions{flex-wrap:wrap;justify-content:center}.tool-float{right:84px;bottom:34px}.line-float{right:12px;bottom:20px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-  
-.nav{display:block;padding:0;margin:0}.nav-inner{padding:0}.nav-links a,.nav-social-link{margin:0}
-</style>
 <style id="partnership-navigation-style">.partnership-nav-link{white-space:nowrap}.partnership-nav-mobile{display:none;color:#f3b0a5!important;font-size:.78rem;font-weight:700;text-decoration:none;white-space:nowrap;align-items:center;min-height:40px}@media(max-width:760px){.partnership-nav-mobile{display:inline-flex!important}}</style>
+<style id="article21-marketing-only">
+.pillar-card{display:block;margin:24px 0 36px;padding:22px;border:1px solid var(--line);border-left:5px solid var(--wine);border-radius:10px;background:#fff;text-decoration:none}
+.pillar-card span,.pillar-card strong{display:block}
+.pillar-card .pillar-label{font-size:.8rem;color:var(--muted);font-weight:800}
+.pillar-card strong{font-size:1.15rem;color:var(--wine);margin:5px 0}
+.pillar-card .pillar-description{color:var(--muted)}
+.pillar-card .pillar-action{margin-top:10px;font-weight:800;color:var(--wine)}
+.pillar-card:hover{border-color:var(--rose)}
+.pillar-card{padding:18px}
+.inline-cta-copy p+p{margin-top:12px!important}.inline-cta-copy h2+p{margin-top:8px!important}
+section.cta{text-align:left}section.cta .cta-actions .btn{text-align:center}
+.free-consult-offer{border-top:1px solid rgba(255,255,255,.32);padding-top:16px;margin:20px 0 16px}.free-consult-offer h3{color:#fff;font-size:1.18rem;line-height:1.45;margin:0 0 9px}.free-consult-offer p{margin:0 0 8px}.free-consult-offer .free-consult-note{font-size:.9rem;color:#f3dcd6}
+</style>
+<style id="consult-visual-preview">
+.inline-cta .free-consult-offer{margin:18px 0 0;padding-top:15px;border-top:1px solid rgba(255,255,255,.32)}
+.free-consult-offer h3.free-consult-title{display:flex;flex-wrap:wrap;align-items:baseline;gap:5px 10px;color:#ffd58a!important;font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif;font-size:clamp(1.26rem,2.6vw,1.56rem);font-weight:900;line-height:1.45;margin:0 0 10px}
+.free-consult-title .free-consult-limit{font-size:.76em;font-weight:850;color:#fff2d5;letter-spacing:.04em}
+.line-float a{display:flex!important;flex-direction:column;align-items:center;gap:3px;width:auto!important;height:auto!important;overflow:visible!important;background:transparent!important;box-shadow:none!important;text-decoration:none}
+.line-float img{width:52px!important;height:52px!important;border-radius:13px;box-shadow:0 3px 12px rgba(0,0,0,.2)}
+.line-float .line-float-label{display:block;margin:0;background:#fff;padding:4px 8px;border-radius:7px;line-height:1.3;text-align:center;color:#4b1717;box-shadow:0 2px 9px rgba(0,0,0,.16);white-space:nowrap}
+.line-float-label strong{display:block;font-size:.82rem;font-weight:900}.line-float-label small{display:block;font-size:.67rem;color:#69534c;font-weight:700}
+.tool-float{right:150px!important;bottom:38px!important}
+@media(max-width:680px){.tool-float{right:138px!important;bottom:28px!important}.line-float{right:12px!important;bottom:12px!important}.line-float img{width:48px!important;height:48px!important}.line-float-label strong{font-size:.77rem}.line-float-label small{font-size:.65rem}}
+</style>
+<style id="ankle-legacy-content-alignment">
+.verdict-table-wrap{margin:22px 0}.verdict-table-scroll{overflow-x:auto;max-width:100%;border:1px solid var(--line);border-radius:10px;background:#fff}.verdict-table{width:100%;min-width:760px;border-collapse:collapse}.verdict-table th,.verdict-table td{padding:14px 15px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}.verdict-table th{background:#efe4dc;color:var(--wine2);font-size:.9rem}.verdict-table tr:last-child td{border-bottom:0}.v-num{font-weight:800;white-space:nowrap;color:var(--wine)}.v-amt{white-space:nowrap;text-align:right!important;font-weight:800;color:var(--wine)}.v-note{color:var(--ink);font-size:.92rem}.hl-row td{background:#fcf6ef}.table-caption{font-size:.86rem;color:var(--muted);margin:12px 0 0;line-height:1.7}.quote-box{margin:18px 0;padding:18px 20px;background:#f7f2ea;border:1px solid var(--line);border-left:4px solid var(--wine);border-radius:8px;font-size:.95rem;line-height:1.85}.quote-box>strong:first-child{display:block;margin-bottom:8px;color:var(--wine)}.quote-box .em,.hl-dark{font-weight:800;color:var(--wine)}.warn-box{margin:20px 0;padding:19px 21px;background:#f2e6dd;border:1px solid #dec8ba;border-radius:9px}.warn-box strong{display:block;color:var(--wine);margin-bottom:6px}.calc-box{margin:22px 0;padding:18px;background:#fff;border:1px solid var(--line);border-radius:9px;text-align:center;color:var(--wine);font-weight:900;font-size:clamp(1.1rem,4vw,1.6rem)}.divider{display:none}.tool-float{display:block}@media(max-width:760px){.verdict-table th,.verdict-table td{padding:12px}.quote-box{padding:15px 16px}.tool-float{display:block}}
+</style>
+<style id="article52-judgment-components">
+.judgment-quote{margin:10px 0 16px;background:#f5f0e9;border:1px solid #d8c9ba;border-radius:8px;overflow:hidden;color:#574d47;font-size:.9rem}
+.quote-label{display:block;padding:7px 14px;background:var(--wine);color:#fff;font-size:.78rem;font-weight:800}
+.quote-text{margin:0;padding:15px 16px}
+.quote-text p{margin:0 0 12px}
+.quote-text p:last-child{margin-bottom:0}
+.judgment-quote mark{background:#ffe39a;color:#3b1614;padding:.02em .14em;border-radius:2px;font-weight:800}
+.plain{margin-top:10px;padding:14px 16px;background:#edf3f0;border-radius:8px;color:#304c44}
+.plain p{margin:4px 0}
+.plain-label{display:block;color:var(--green);font-size:.82rem;font-weight:900}
+.reading-prompt{margin:26px 0;padding:18px 20px;background:#fff;border:1px solid var(--line);border-radius:9px}
+.reading-prompt p{margin:0 0 8px;color:var(--green)}
+.reading-prompt a{font-weight:800;text-decoration:underline;text-underline-offset:4px}
+.reading-prompt p:last-child{margin-bottom:0}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">跳至主要內容</a>
@@ -175,17 +141,18 @@
 
 
 
-<header class="hero"><div class="hero-inner"><p class="eyebrow">判決分析</p><h1>車禍腳踝骨折慰撫金能拿多少？8筆真實判決分析</h1><p class="meta">鄧宇律師｜發布 <time datetime="2026-07-09">2026年7月9日</time>｜更新 <time datetime="2026-07-11">2026年7月11日</time></p></div></header>
+<header class="hero"><div class="hero-inner"><p class="eyebrow">判決分析</p><h1>車禍腳踝骨折慰撫金能拿多少？8筆真實判決分析</h1><p class="dek">同樣是腳踝部位骨折，8件法院判決的精神慰撫金從9,000元到364萬元。從傷勢、治療經過與舉證內容，理解實際求償的關鍵。</p><p class="meta">鄧宇律師｜發布 <time datetime="2026-07-09">2026年7月9日</time>｜更新 <time datetime="2026-07-11">2026年7月11日</time></p></div></header>
 
 <main id="main-content">
-<p>同樣是車禍造成腳踝部位骨折，真實判決的慰撫金從9,000元到364萬元都有，差距400倍。這篇用8筆真實判決說明影響金額的關鍵因素——先說結論：差最多的可能不是傷勢，而是求償的方式。</p>
+<p class="lead">同樣是車禍造成腳踝部位骨折，真實判決的慰撫金從9,000元到364萬元都有，差距400倍。這篇用8筆真實判決說明影響金額的關鍵因素——先說結論：差最多的可能不是傷勢，而是求償的方式。</p>
 
   <hr class="divider">
 
-  <h2>一、8筆真實判決對照</h2>
+  <nav class="toc" aria-label="文章目錄"><strong>本文重點</strong><ol><li><a href="#ankle-section-1">8筆真實判決對照</a></li><li><a href="#ankle-section-2">從判決看出什麼</a></li><li><a href="#ankle-section-3">隱藏變數：9,000元和364萬，差在把故事講給法院聽</a></li><li><a href="#ankle-section-4">從走路、工作到原本的生活，律師如何協助你爭取賠償？</a></li><li><a href="#ankle-section-5">知道法院判賠多少，下一步就是如何真正取得賠償</a></li></ol></nav>
+<h2 id="ankle-section-1">一、8筆真實判決對照</h2>
 
   <div class="verdict-table-wrap">
-    <table class="verdict-table">
+    <div class="verdict-table-scroll" role="region" aria-label="判決比較，可水平捲動" tabindex="0"><table class="verdict-table">
       <thead>
         <tr>
           <th></th>
@@ -253,29 +220,30 @@
           <td class="v-amt">364萬</td>
         </tr>
       </tbody>
-    </table>
+    </table></div>
 
-  <section class="inline-cta" aria-labelledby="mid-tool-cta-title"><div class="inline-cta-copy"><h2 id="mid-tool-cta-title">你的腳踝骨折合併韌帶、關節或其他傷勢？</h2><p>先比對更多相近傷勢的判決範圍，並整理目前可確認的醫療費、工作損失與其他求償項目。</p></div><div class="cta-actions"><a class="btn" href="https://tengyulaw.tw/calculator/" target="_blank" rel="noopener">免費製作車禍求償明細</a><a class="btn" href="https://lin.ee/yfDGMXo" target="_blank" rel="noopener" data-line-location="article_table_cta">加LINE取得律師免費初評</a></div></section>
+
     <p class="table-caption">以上資料來自司法院公開判決，慰撫金為過失相抵前金額。</p>
     <p class="table-caption" style="margin-top:6px;"><strong style="color:#555;">名詞說明：</strong>腳踝部位的骨折在判決中常見的有內踝／外踝骨折（腳踝兩側突起處）、三髁骨折（內踝、外踝、後踝同時骨折）、距骨與跟骨骨折（腳踝下方與腳跟的骨頭）。開放性骨折指骨頭穿出皮膚或傷口深及骨折處，通常較嚴重。以上為網路資訊，非專業醫療意見。</p>
   </div>
 
   <hr class="divider">
 
-  <h2>二、從判決看出什麼</h2>
+  <h2 id="ankle-section-2">二、從判決看出什麼</h2>
 
   <h3>韌帶、脫臼、開放性是三個加重訊號</h3>
   <p>單純的內踝或外踝骨折金額較低。合併韌帶損傷（判決2、6）、骨折併脫臼（判決3）、開放性粉碎性骨折（判決4）的金額逐級上升。腳踝是承重關節，這些併發傷勢往往代表更長的復健期和後遺症風險，法院看得到。</p>
 
   <h3>傷勢的終點不一定是傷勢的全部</h3>
-  <p>判決7一開始是距骨開放性粉碎性骨折，經過清創、死骨清除、鋼釘內固定等4次以上手術，仍因骨頭韌帶肌腱壞死、疑似骨髓炎，最終膝下截肢，慰撫金300萬。腳踝傷勢的特殊之處在於它可能惡化——求償時傷勢是否已經固定，會直接影響你該不該急著和解。（延伸閱讀：<a href="article-6.html">車禍後傷勢還沒確定，可以先簽調解嗎？</a>）</p>
+  <p>判決7一開始是距骨開放性粉碎性骨折，經過清創、死骨清除、鋼釘內固定等4次以上手術，仍因骨頭韌帶肌腱壞死、疑似骨髓炎，最終膝下截肢，慰撫金300萬。腳踝傷勢的特殊之處在於它可能惡化——求償時傷勢是否已經固定，會直接影響你該不該急著和解。</p>
+<div class="reading-prompt"><p>傷勢尚未確定，應該何時和解？</p><p><strong>請見：</strong><a href="article-6.html">車禍後傷勢還沒確定，可以先簽調解嗎？</a></p></div>
 
   <h3>法官審酌的不只是傷勢</h3>
   <p>雙方身分、職業、資力、加害行為態樣都在審酌範圍內。判決5的總經理、判決7的負責人，職業與資力都是金額的變數之一。而判決8，或許是這個變數被發揮到極致的例子。</p>
 
   <hr class="divider">
 
-  <h2>三、隱藏變數：9,000元和364萬，差在把故事講給法院聽</h2>
+  <h2 id="ankle-section-3">三、隱藏變數：9,000元和364萬，差在把故事講給法院聽</h2>
 
   <p style="font-size:0.82rem;color:#999;">（以下判決書引用內容均為原文照錄，未做修飾）</p>
 
@@ -283,45 +251,25 @@
 
   <p>先看原告在起訴時，自己是怎麼寫慰撫金這一項的：</p>
 
-  <div class="quote-box">
-    <strong>原告主張</strong>
-    精神慰撫金9,000元：原告平日下班都會打球，一系爭車禍受傷無法打球運動，<span class="em">原告繳的會員費用都浪費了</span>，且因沒運動全身感覺不舒服，身體變差，原告右上臂也因撐拐杖同痛不已，因為腳受傷無法走路，很多事都不能做，造成生活極大不便，爰請求精神慰撫金9,000元。
-  </div>
-
-  <p>看到了嗎——住院12天、在家休養78天、上下樓梯要先生扶持的內外踝骨折，這些痛苦她都寫了，但最後把價格標在9,000元，錨點大概是那筆「浪費掉的會員費」。</p>
-
-  <p>然後看法院怎麼判：</p>
-
-  <div class="quote-box">
-    <strong>法院判決</strong>
-    本院審酌原告因被告上開過失行為，受有系爭傷害，其精神上自受有相當之痛苦，並參酌兩造之身分、教育程度、經濟狀況、本件事發原因、經過、被告侵權行為情節及原告所受之傷害程度等一切情況，認<span class="em">原告請求</span>被告賠償精神慰撫金9,000元，<span class="em">尚屬適當</span>。
-  </div>
+  <blockquote class="judgment-quote"><span class="quote-label">原告主張</span><div class="quote-text"><p>精神慰撫金9,000元：原告平日下班都會打球，一系爭車禍受傷無法打球運動，<mark>原告繳的會員費用都浪費了</mark>，且因沒運動全身感覺不舒服，身體變差，原告右上臂也因撐拐杖同痛不已，因為腳受傷無法走路，很多事都不能做，造成生活極大不便，爰請求精神慰撫金9,000元。</p></div></blockquote>
+<blockquote class="judgment-quote"><span class="quote-label">法院判決</span><div class="quote-text"><p>本院審酌原告因被告上開過失行為，受有系爭傷害，其精神上自受有相當之痛苦，並參酌兩造之身分、教育程度、經濟狀況、本件事發原因、經過、被告侵權行為情節及原告所受之傷害程度等一切情況，認<mark>原告請求</mark>被告賠償精神慰撫金9,000元，<mark>尚屬適當</mark>。</p></div></blockquote>
+<div class="plain"><span class="plain-label">白話說明</span><p>看到了嗎——住院12天、在家休養78天、上下樓梯要先生扶持的內外踝骨折，這些痛苦她都寫了，但最後把價格標在9,000元，錨點大概是那筆「浪費掉的會員費」。</p>
 
   <p>法院並不是說「這個傷只值9,000元」，它說的是「<span class="hl-dark">原告請求9,000元，尚屬適當</span>」。民事訴訟採處分權主義，法院不能超出你的請求範圍判決。你只要9,000，法官就算認為這個傷勢慰撫金更高，也只能給你9,000。</p>
 
-  <div class="warn-box">
-    <strong>⚠️ 請求金額決定了法院能給你的天花板</strong>
-    不管傷勢多嚴重，不管法官認為合理金額是多少，法院都不能超出你的請求範圍來判決。這個上限，只有你自己能設。
-  </div>
 
-  <p>此外本案請求的111,600元看護費，因為診斷書上沒有記載需人看護，被法院全數駁回。先生扶她上下樓、幫她敷藥、包辦家事都是真的，但沒有寫進診斷證明，法律上就難以請求賠償。（延伸閱讀：<a href="article-3.html">肱骨骨折、兩個月不能工作，慰撫金只拿到377元——這就是法律</a>）</p>
 
-  <h3>判決8的364萬，是把「失去的人生」舉證給法院看</h3>
+  <p>此外本案請求的111,600元看護費，因為診斷書上沒有記載需人看護，被法院全數駁回。先生扶她上下樓、幫她敷藥、包辦家事都是真的，但沒有寫進診斷證明，法律上就難以請求賠償。</p><p><strong>請求金額決定了法院能給你的天花板</strong></p><p>不管傷勢多嚴重，不管法官認為合理金額是多少，法院都不能超出你的請求範圍來判決。這個上限，只有你自己能設。</p></div>
+<div class="reading-prompt"><p>想進一步了解求償金額如何影響法院判決？</p><p><strong>請見：</strong><a href="article-3.html">肱骨骨折、兩個月不能工作，慰撫金只拿到377元——這就是法律</a></p></div>
+<h3>判決8的364萬，是把「失去的人生」舉證給法院看</h3>
 
   <p>再看判決8，法院在酌定慰撫金時是這樣寫的：</p>
 
-  <div class="quote-box">
-    <strong>法院判決</strong>
-    經審酌本件被告違失程度，及原告至114年1月6日止，尚不能復原如初，顯然原告於本件受害程度甚劇，且參酌原告之職業技術及專業能力，併其興趣（見附民卷第151頁至第189頁），對於1位熱愛自然，能登山，亦能下海潛水之熱血壯年而言，<span class="em">對於伊人生抽離之事物，非常人所能完全體會</span>，如以原告年薪計算5年，其損失之潛在薪資，亦不容小覷，然同時應考量原告非完全喪失工作能力，僅係其人生出現之插曲，對伊人生之障礙，難免湧生心理及精神上之壓力，兼衡兩造學經歷及生活狀況等一切情狀後（見本院卷第30頁背面、第41頁、第46頁至第63頁、第74頁至第77頁），認為被告應給付原告慰撫金額，應以364萬元為適當。
-  </div>
+  <blockquote class="judgment-quote"><span class="quote-label">法院判決</span><div class="quote-text"><p>經審酌本件被告違失程度，及原告至114年1月6日止，尚不能復原如初，顯然原告於本件受害程度甚劇，且參酌原告之職業技術及專業能力，併其興趣（見附民卷第151頁至第189頁），對於1位熱愛自然，能登山，亦能下海潛水之熱血壯年而言，<mark>對於伊人生抽離之事物，非常人所能完全體會</mark>，如以原告年薪計算5年，其損失之潛在薪資，亦不容小覷，然同時應考量原告非完全喪失工作能力，僅係其人生出現之插曲，對伊人生之障礙，難免湧生心理及精神上之壓力，兼衡兩造學經歷及生活狀況等一切情狀後（見本院卷第30頁背面、第41頁、第46頁至第63頁、第74頁至第77頁），認為被告應給付原告慰撫金額，應以364萬元為適當。</p></div></blockquote>
+<div class="plain"><span class="plain-label">白話說明</span><p>「對於伊人生抽離之事物，非常人所能完全體會」——這句話不是法官憑空寫出來的。原告具體提出了職業與生活型態的證據（判決引用的卷證範圍近40頁）：月薪8萬多的科技公司工程師、工作需要巡查1,400公尺的產線、熱愛登山與潛水。跟骨骨折毀掉的不只是一塊骨頭，是這個人原本的生活方式，而他讓法院「看見」了這件事。</p>
 
-  <p>「對於伊人生抽離之事物，非常人所能完全體會」——這句話不是法官憑空寫出來的。原告具體提出了職業與生活型態的證據（判決引用的卷證範圍近40頁）：月薪8萬多的科技公司工程師、工作需要巡查1,400公尺的產線、熱愛登山與潛水。跟骨骨折毀掉的不只是一塊骨頭，是這個人原本的生活方式，而他讓法院「看見」了這件事。</p>
-
-  <p>同時注意，法院也同時考量了「原告非完全喪失工作能力，僅係其人生出現之插曲」。364萬是法院把「失去的」和「還留著的」放上天平之後的結果。</p>
-
-
-
-  <h3>同一種傷，差400倍的原因</h3>
+  <p>同時注意，法院也同時考量了「原告非完全喪失工作能力，僅係其人生出現之插曲」。364萬是法院把「失去的」和「還留著的」放上天平之後的結果。</p></div>
+<h3>同一種傷，差400倍的原因</h3>
 
   <div class="calc-box">
     9,000元 vs 3,640,000元
@@ -333,18 +281,31 @@
 
   <hr class="divider">
 
-  <h2>四、評估工具能幫你什麼</h2>
+  <section class="inline-cta" aria-labelledby="mid-tool-cta-title"><div class="inline-cta-copy"><h2 id="mid-tool-cta-title">車禍之後，你失去的可能不只是幾個月的薪水</h2>
+<p>有人因車禍造成腳踝骨折，手術後仍必須靠拐杖行走，上下樓梯也需要家人協助。幾個月過去，原本喜歡的運動、旅行及休閒活動都還沒有恢復，就連回到工作崗位，也發現自己已經無法像以前一樣長時間站立或行走。</p>
+<p>即使重新回到職場，也不代表勞動能力已經完全恢復。如果傷勢留下長期的功能障礙，除了精神慰撫金及休養期間的工作損失，未來的勞動能力減損也可能是一筆相當可觀的賠償。</p>
+<p><strong>車禍改變的可能是你往後數十年的工作與生活，而這些損失，都需要在求償過程中被充分呈現。</strong></p>
 
-  <p>以上8筆是從資料庫中挑選的腳踝部位骨折判決，盡量呈現從最輕到最重的完整光譜。實際個案中，腳踝骨折合併其他部位傷勢的情況很常見，評估工具裡也有收錄這類複合傷勢的判決可供對照。</p>
-
-  <p>工具收錄了2,600筆以上的真實車禍判決，得出的光譜是根據更完整的判決分布計算的，協助你在談判、訴訟前知道同類傷勢的落點在哪，不是憑感覺開口，做出更有把握的決定。</p>
-<p>如果您的情況比較複雜，或是有其他問題想詢問，歡迎加LINE聊聊。</p>
-
-
-  <!-- SEO related articles -->
-  <hr class='divider'>
-
-  <section class="settlement-next">
+<p>網路文章與法院判決可以幫助你了解有哪些賠償可以請求，卻無法直接替你取得賠償。<strong>真正要爭取權利，還需要在協商、調解或訴訟中，提出有法律及證據支持的主張，讓對方或法院接受你的請求。</strong></p>
+<p><strong>只要正在處理車禍爭議，或者是有其他任何法律問題，都可以加入我的官方 LINE，由鄧宇律師本人免費初評</strong>，先協助釐清目前面對的法律問題、重要證據及後續處理方向，不必立即委任律師。</p>
+<div class="free-consult-offer"><h3 class="free-consult-title"><span class="free-consult-limit">每月限量</span> <span>15分鐘免費法律諮詢</span></h3><p>經 LINE 免費文字初評後，視案件情況及可預約時段安排語音諮詢。</p></div>
+</div><div class="cta-actions"><a class="btn" href="https://tengyulaw.tw/calculator/" target="_blank" rel="noopener">免費製作車禍求償明細</a><a class="btn" href="https://lin.ee/yfDGMXo" target="_blank" rel="noopener" data-line-location="article_table_cta">加LINE取得律師免費初評</a></div></section>
+<h2 id="ankle-section-4">四、從走路、工作到原本的生活，律師如何協助你爭取賠償？</h2>
+<p>腳踝骨折可能讓原本簡單的事情，例如通勤、上下樓梯或運動，都變得相當困難。對於需要長時間站立、行走的工作者而言，這些影響也可能持續反映在工作及收入上。</p>
+<p>在協助這類案件時，我會從以下幾個方向著手：</p>
+<ul class="checklist"><li><strong>研究醫療紀錄：</strong>研究醫療、手術與復健紀錄，了解目前負重、行走及關節功能。</li><li><strong>分析各項損害：</strong>核對看護、休養、收入與可能的後續治療損害，評估勞動能力減損。</li><li><strong>研究相關法院判決：</strong>研究判決如何評價生活及職業功能的影響。</li><li><strong>擬定求償策略：</strong>綜合傷勢恢復狀況、肇責及證據，與當事人討論求償及和解策略。</li></ul>
+<p><strong>我希望透過證據及法律，讓當事人實際失去的生活便利與承受的痛苦，有機會在求償過程中得到充分的重視。</strong></p>
+<h2 id="ankle-section-5">五、知道法院判賠多少，下一步就是如何真正取得賠償</h2>
+<p>你可以透過本文及免費的車禍求償評估工具，初步了解自己的傷勢可能落在哪個賠償區間。</p>
+<p>但即使已經知道合理的賠償金額，仍需要與對方或保險公司協商。如果案件最終進入法院，也需要撰寫書狀、整理證據、出庭，並回應對方提出的各項主張。</p>
+<p>車禍本身就可能打亂原本的生活，在治療、復健及工作的同時，還要抽出時間處理這些法律問題，確實相當辛苦。</p>
+<p><strong>我採取由本人直接處理案件的方式。</strong>從初步了解問題、討論案件方向，到正式委任後的法律研究、主要書狀撰擬及出庭，都由我本人負責。你不必擔心當初與你討論案情、接受委任的律師，與後續實際處理案件的律師是不同的人。</p>
+<p>為了讓自己有足夠的時間研究每一件案件、了解當事人的需求，<strong>我原則上每月最多接受兩件新的案件委任</strong>，希望每一位當事人的案件，都能得到充分的時間與重視。</p>
+<p>如果你不熟悉法律程序，或是沒有足夠的時間與心力處理求償事宜，也可以將這些法律上的工作交由我協助處理。</p>
+<p>我希望透過自己的專業，幫助當事人爭取依法應有的權益，也讓當事人能夠少一些法律上的煩惱，多一些時間照顧自己、回到原本的生活。</p>
+<p><strong>只要正在處理車禍爭議，或者是有其他任何法律問題，都可以加入我的官方 LINE，由鄧宇律師本人免費初評。</strong>我們可以先一起釐清目前的問題及處理方向，再依照你的實際需求，決定是否需要進一步諮詢或委任律師。</p>
+<a class="pillar-card" href="https://tengyulaw.tw/taoyuan-traffic-accident-lawyer.html"><span class="pillar-label">相關法律服務</span><strong>桃園車禍律師｜求償、調解與訴訟服務</strong><span class="pillar-description">從事故責任、醫療證據到賠償爭議，了解鄧宇律師如何親自協助處理車禍案件，以及免費初評、正式諮詢和委任的方式。</span><span class="pillar-action">了解車禍法律服務 →</span></a>
+<section class="settlement-next">
   <h2>查完判決金額，和解時要怎麼開價？</h2>
   <p>了解相近傷勢的法院判賠範圍，只是估算的起點。實際走到與對方或保險公司調解時，還要把醫療費、看護費、工作損失、肇責、已領保險及現有證據一起納入，才能判斷開價與可以接受的範圍。</p>
   <aside class="inline-reading"><strong>準備進入調解，和解金應該怎麼開？</strong>本文介紹法院判賠資料如何轉成私人和解的談判基準，以及哪些因素可能影響最後金額：<br><a href="article-73.html">車禍和解金談多少才合理？用2,600筆法院判賠資料建立談判基準</a></aside>
@@ -356,13 +317,16 @@
     <li><a href="article-16.html">車禍除疤費用法院會認可嗎？實際費用怎麼認定？從被駁回到准許</a></li>
     <li><a href="article-19.html">車禍膝蓋／髕骨骨折慰撫金能拿多少？6筆真實判決分析</a></li>
   </ul>
-
-  <section class="cta">
-  <h2>需要進一步協助？</h2>
-  <p>如果不知道判決資料如何套用到自己的傷勢，或對肇責、求償項目與和解金額仍有疑問，可以先整理事故資料、診斷證明及相關單據。</p>
-  <p>可以先使用免費評估工具整理求償項目，也可以加入官方LINE，由鄧律師查看現有資料並進行免費初評。</p>
-  <div class="cta-actions"><a class="btn" href="https://tengyulaw.tw/calculator/">使用慰撫金評估工具</a><a class="btn" href="https://lin.ee/yfDGMXo" target="_blank" rel="noopener" data-line-location="article_end_cta">加LINE取得律師免費初評</a></div>
+<section class="cta">
+<h2>正在處理車禍求償？先找鄧宇律師免費確認自己的權利與求償方向</h2>
+<p>車禍求償沒有想像中那麼簡單。知道自己可以請求哪些賠償，只是第一步；真正要取得賠償，還需要在協商、調解或訴訟中，提出有證據支持的主張。<strong>如果漏列損害、書狀主張不完整，或過早接受和解，都可能影響原本應有的權益。</strong></p>
+<p>從研究判決、整理證據、評估賠償，到協商、撰寫書狀及出庭，<strong>有律師協助可以大幅減輕你在治療與生活之外的法律負擔，也讓求償有更充分的準備。</strong></p>
+<p><strong>只要正在處理車禍爭議，或者是有其他任何法律問題，都可以加入我的官方 LINE，由鄧宇律師本人免費初評</strong>，先協助釐清目前面對的法律問題與處理方向。是否需要進一步諮詢或委任，可以再一起討論，讓你更有準備地主張自己依法應有的權利。</p>
+<div class="free-consult-offer"><h3 class="free-consult-title"><span class="free-consult-limit">每月限量</span> <span>15分鐘免費法律諮詢</span></h3><p>除了免費文字初評，我也會視案件情況安排15分鐘免費語音諮詢，讓我們有機會直接討論你的問題及後續處理方向。</p><p class="free-consult-note">免費諮詢須經律師初評後，依案件情況及可預約時段安排。</p></div>
+<div class="cta-actions"><a class="btn" href="https://tengyulaw.tw/calculator/">免費製作車禍求償明細</a><a class="btn" href="https://lin.ee/yfDGMXo" target="_blank" rel="noopener" data-line-location="article_end_cta">加LINE取得律師免費初評</a></div>
 </section>
+
+
 
   <div class="disclaimer">
     本文內容僅供參考，不構成法律建議。個案情況不同，建議諮詢專業律師評估。
@@ -372,7 +336,7 @@
 
 <footer class="footer"><div class="footer-inner"><p class="footer-meta"><strong>鄧宇法律事務所</strong><br>文章作者：鄧宇律師　｜　<a href="/">返回首頁</a></p><div class="footer-actions"><a class="footer-phone" href="tel:0911494236">0911-494-236</a><div class="footer-social" aria-label="頁尾社群連結"><a href="https://www.instagram.com/tengyu.exe/" target="_blank" rel="noopener me" aria-label="Instagram"><img src="https://cdn.simpleicons.org/instagram/f3b0a5" alt="" width="20" height="20"></a><a href="https://www.facebook.com/profile.php?id=61591741754267&amp;locale=zh_TW" target="_blank" rel="noopener me" aria-label="Facebook"><img src="https://cdn.simpleicons.org/facebook/f3b0a5" alt="" width="20" height="20"></a><a href="https://www.threads.net/@tengyu.exe" target="_blank" rel="noopener me" aria-label="Threads"><img src="https://cdn.simpleicons.org/threads/f3b0a5" alt="" width="20" height="20"></a></div></div></div></footer>
 <a class="tool-float" href="https://tengyulaw.tw/calculator/" aria-label="免費評估慰撫金，開啟評估工具"><strong>免費評估慰撫金</strong>開啟評估工具 →</a>
-<div class="line-float"><a href="https://lin.ee/yfDGMXo" target="_blank" rel="noopener" title="LINE諮詢鄧宇律師" data-line-location="floating_line"><img src="images/line-icon.png" alt="LINE諮詢" width="60" height="60"></a><div class="line-float-label">LINE諮詢</div></div>
+<div class="line-float"><a href="https://lin.ee/yfDGMXo" target="_blank" rel="noopener" title="LINE免費初評，15分鐘免費諮詢須經評估安排" aria-label="LINE免費初評，15分鐘免費諮詢須經評估安排" data-line-location="floating_line"><img src="images/line-icon.png" alt="LINE" width="60" height="60"><span class="line-float-label"><strong>15分鐘免費諮詢</strong><small>經初評後安排</small></span></a></div>
 <script>(function(){const tools=document.querySelector('.nav-tools');const trigger=document.querySelector('.nav-tools-trigger');if(!tools||!trigger)return;function close(){tools.classList.remove('is-open');trigger.setAttribute('aria-expanded','false')}trigger.addEventListener('click',function(event){event.stopPropagation();const open=tools.classList.toggle('is-open');trigger.setAttribute('aria-expanded',String(open))});document.addEventListener('click',function(event){if(!tools.contains(event.target))close()});document.addEventListener('keydown',function(event){if(event.key==='Escape'){close();trigger.focus()}})})();</script>
 </body>
 </html>
