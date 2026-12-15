@@ -619,7 +619,7 @@ function statusLabel(value) {
 }
 
 function buildShareText(mode) {
-  const purpose = mode === "engage" ? "洽談委任律師協助處理" : "申請律師免費初評";
+  const purpose = mode === "engage" ? "洽談委任律師協助處理" : "加入LINE免費諮詢";
   const rows = [
     "您好，我已完成成年子女對父母扶養義務線上自評。",
     "",
@@ -639,7 +639,7 @@ function openShareDialog(mode) {
   shareConsent.checked = false;
   shareError.hidden = true;
   copyStatus.textContent = "";
-  $("#shareTitle").textContent = mode === "engage" ? "確認委任需求摘要" : "確認免費初評摘要";
+  $("#shareTitle").textContent = mode === "engage" ? "確認委任需求摘要" : "確認免費諮詢摘要";
   shareDialog.showModal();
 }
 

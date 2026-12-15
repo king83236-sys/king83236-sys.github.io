@@ -88,7 +88,7 @@
   }
   </script>
 <style id="partnership-navigation-style">.partnership-nav-link{white-space:nowrap}.partnership-nav-mobile{display:none;color:#f3b0a5!important;font-size:.78rem;font-weight:700;text-decoration:none;white-space:nowrap;align-items:center;min-height:40px}@media(max-width:640px){.partnership-nav-mobile{display:inline-flex!important}}</style>
-</head>
+<style id="review-offer-style">.review-consult{margin:16px 0;padding:14px 16px;border:1px solid currentColor;border-radius:10px;line-height:1.6;text-align:left}.review-consult strong{display:block;color:inherit;font-size:1.13em;margin-bottom:6px}.review-consult p{margin:4px 0;font-size:.95em}.cta .review-consult,.inline-cta .review-consult{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.35)}.cta .review-consult strong,.inline-cta .review-consult strong{color:#ffe0a1}</style><style id="review-v2-style">.review-booking-note{font-size:.78rem;line-height:1.6;opacity:1;text-align:center;margin:8px auto 0;padding:0 16px 10px;color:#cdbdb7;max-width:900px}</style></head>
 <body>
   <div class="law-firm-banner">
     <div class="law-firm-banner-inner">
@@ -231,12 +231,12 @@
 
       <aside class="contact-panel" aria-labelledby="contactTitle">
         <h2 id="contactTitle">您不必再自己摸索</h2>
-        <p>傳送自評結果，先由律師進行免費初評，確認處理方向；若您已準備進一步處理，也可直接洽談委任，由律師協助後續程序。</p>
-        <button class="primary-button contact-button" id="freeReviewButton" type="button">傳送自評結果由律師進行免費初評</button>
+        <p>您可以傳送自評結果，洽詢鄧宇律師本人提供的15分鐘免費法律諮詢；若已準備進一步處理，也可直接洽談委任。</p>
+        <button class="primary-button contact-button" id="freeReviewButton" type="button">加入LINE免費諮詢</button>
         <button class="secondary-button contact-button" id="engageButton" type="button">我要委任律師協助處理</button>
         <div class="review-scope">
-          <h3>免費初評範圍</h3>
-          <p>律師將依您的自評結果與相關文件，初步確認案件方向、重要時機及可採取的法律行動，並說明後續適合的處理方式。</p>
+          <h3>每月限量｜15分鐘免費法律諮詢</h3>
+          <p>由鄧宇律師本人提供法律諮詢，協助您釐清目前面對的法律問題及後續處理方向。</p>
         </div>
         <button class="text-button restart-result" id="restartResult" type="button">重新填寫自評</button>
       </aside>
@@ -253,7 +253,7 @@
       <textarea id="shareText" rows="13" aria-label="自評結果摘要"></textarea>
       <label class="consent-row">
         <input id="shareConsent" type="checkbox">
-        <span>我同意自行將上述摘要提供給律師，用於免費初評或洽談委任。</span>
+        <span>我同意自行將上述摘要提供給律師，用於洽詢法律諮詢或委任。</span>
       </label>
       <p id="shareError" class="form-error" role="alert" hidden>請先勾選同意，再繼續傳送。</p>
       <div class="dialog-actions">
@@ -279,7 +279,7 @@
         </div>
       </div>
     </div>
-  </footer>
+  <p class="review-booking-note">免費諮詢採預約制，依案件情況及可預約時段安排。</p></footer>
 
   <script src="app.js" defer></script>
 </body>
