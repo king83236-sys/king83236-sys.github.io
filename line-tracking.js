@@ -16,7 +16,7 @@
   // Add a reviewed article ID to ONE group; unknown articles stay "other".
   // Keep traffic-specific criminal cases in traffic_accident for continuity.
   const topicArticles = {
-    traffic_accident: new Set([...Array.from({ length: 52 }, (_, i) => i + 1), 73, 80, 81, 82, 83, 84, 85, 86, 112]),
+    traffic_accident: new Set([...Array.from({ length: 52 }, (_, i) => i + 1), 73, 80, 81, 82, 83, 84, 85, 86, 112, 113]),
     parent_support: new Set([53, 55, 56, 57, 58, 59, 60]),
     child_support: new Set([54, 61, 62, 63, 64, 65, 66]),
     criminal: new Set([67, 68, 69, 70, 71, 72, 74, 76, 77, 78, 79, 87, 88, 91]),

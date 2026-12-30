@@ -791,7 +791,28 @@
 .line-float a{display:flex!important;flex-direction:column;align-items:center;gap:3px;width:auto!important;height:auto!important;text-decoration:none}.line-float img{width:52px!important;height:52px!important}.home-float-label{display:block;background:#fff;color:#4b1717;text-align:center;padding:4px 8px;border-radius:7px;line-height:1.3;white-space:nowrap}.home-float-label strong{display:block;font-size:.82rem;font-weight:900}.home-float-label small{display:block;font-size:.67rem;color:#69534c;font-weight:700}
 @media(max-width:640px){.home-consult-offer{margin-top:18px;padding-top:12px}.home-consult-title strong{font-size:1.3rem}.home-consult-offer p{font-size:.88rem}.line-float img{width:48px!important;height:48px!important}.home-float-label strong{font-size:.77rem}.home-float-label small{font-size:.65rem}}
 </style>
-<style id="review-offer-style">.review-consult{margin:16px 0;padding:14px 16px;border:1px solid currentColor;border-radius:10px;line-height:1.6;text-align:left}.review-consult strong{display:block;color:inherit;font-size:1.13em;margin-bottom:6px}.review-consult p{margin:4px 0;font-size:.95em}.cta .review-consult,.inline-cta .review-consult{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.35)}.cta .review-consult strong,.inline-cta .review-consult strong{color:#ffe0a1}</style><style id="review-v2-style">.review-booking-note{font-size:.78rem;line-height:1.6;opacity:1;text-align:center;margin:8px auto 0;padding:0 16px 10px;color:#cdbdb7;max-width:900px}</style></head>
+<style id="review-offer-style">.review-consult{margin:16px 0;padding:14px 16px;border:1px solid currentColor;border-radius:10px;line-height:1.6;text-align:left}.review-consult strong{display:block;color:inherit;font-size:1.13em;margin-bottom:6px}.review-consult p{margin:4px 0;font-size:.95em}.cta .review-consult,.inline-cta .review-consult{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.35)}.cta .review-consult strong,.inline-cta .review-consult strong{color:#ffe0a1}</style><style id="review-v2-style">.review-booking-note{font-size:.78rem;line-height:1.6;opacity:1;text-align:center;margin:8px auto 0;padding:0 16px 10px;color:#cdbdb7;max-width:900px}</style><link rel="stylesheet" href="/firm-mobile-nav.css?v=1"><script src="/firm-mobile-nav.js?v=1" defer></script>
+<style id="experience-preview-v2">.experience-preview-list{border:0;display:grid;gap:12px}.experience-preview-row{display:block;padding:20px 22px;background:#fff;border:1px solid #e3d8ca;border-left:4px solid #79433b;border-radius:9px}.experience-preview-row h3{font-size:1.12rem;line-height:1.5;margin:0 0 6px}.experience-preview-row p{font-size:.92rem;line-height:1.7}.experience-preview-actions{display:flex;flex-wrap:wrap;gap:8px 10px;margin-top:14px}.experience-preview-case-link{display:inline-flex;align-items:center;justify-content:space-between;gap:15px;min-height:42px;padding:7px 12px;margin:0;border:1px solid #e0c7bd;border-radius:6px;background:#f8f1ed;color:#6a2924;text-decoration:none;font-size:.85rem;line-height:1.45;font-weight:750}.experience-preview-case-link:hover{background:#efe0d7;text-decoration:none}.experience-preview-case-link span{font-size:1rem}.experience-preview-link{margin-top:15px;display:inline-flex;align-items:center;min-height:44px;line-height:1.5}.experience-title-break{display:block}@media(max-width:760px){.experience-preview-title{word-break:normal}.experience-title-break{display:inline}.experience-preview-row{padding:17px 15px}.experience-preview-actions{flex-direction:column;align-items:stretch;gap:7px}.experience-preview-case-link{width:100%}.experience-preview .dossier-container{gap:18px}.experience-preview-head h2{font-size:1.62rem;line-height:1.4}}</style>
+<style id="home-guide-v1">
+.home-guide-trigger{display:none}
+.home-guide-trigger[hidden]{display:none!important}
+@media(max-width:1000px){.home-guide-trigger{display:flex;position:fixed;left:12px;bottom:calc(15px + env(safe-area-inset-bottom));z-index:998;min-height:44px;align-items:center;gap:8px;padding:10px 13px;background:#fff;border:1px solid #dfd5c8;border-radius:10px;color:#4b1717;font:inherit;font-size:.85rem;font-weight:800;box-shadow:0 3px 12px #23181520;cursor:pointer}}
+.home-guide-trigger:focus-visible,.home-guide-close:focus-visible,.home-guide-list a:focus-visible{outline:3px solid #d4786a;outline-offset:2px}
+.home-guide-icon{display:grid;gap:3px;width:15px}.home-guide-icon i{height:2px;background:currentColor;border-radius:2px}
+#home-guide:not([open]){display:none}
+#home-guide{position:fixed;inset:auto 0 0;margin:0 auto;width:min(100%,520px);max-width:100%;max-height:min(78dvh,640px);overflow:auto;overscroll-behavior:contain;background:#fff;color:#231815;border:1px solid #dfd5c8;border-radius:16px 16px 0 0;padding:18px 20px max(20px,env(safe-area-inset-bottom));box-shadow:0 -10px 40px #23181530;text-align:left}
+#home-guide::backdrop{background:#23181566}
+.home-guide-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:10px;color:#4b1717}
+.home-guide-head strong{font-size:1.08rem}
+.home-guide-close{border:1px solid #dfd5c8;border-radius:8px;background:#fff;color:#4b1717;font-size:1.35rem;width:44px;height:44px;cursor:pointer}
+.home-guide-list{list-style:none;margin:0;padding:0}
+.home-guide-list li+li{border-top:1px solid #e4dcd1}
+.home-guide-list a{display:flex;align-items:center;justify-content:space-between;gap:15px;min-height:48px;padding:11px 2px;color:#4b1717;font-size:.95rem;font-weight:700;text-decoration:none;line-height:1.5}
+.home-guide-list a span{font-size:1.15rem;font-weight:500}
+#contact,#experience-preview-title,#tools,#articles,#about,#lectures,#homepage-title{scroll-margin-top:86px}
+html:has(#home-guide[open]){overflow:hidden}
+</style>
+</head>
 
 <body>
 
@@ -1021,7 +1042,7 @@
 
     <div class="experience-preview-head">
 
-      <h2 id="experience-preview-title">曾協助處理的<br>案件類型</h2>
+      <h2 id="experience-preview-title">曾協助處理的<span class="experience-title-break"></span>案件類型</h2>
 
 
 
@@ -1035,7 +1056,7 @@
 
           <h3>刑事案件</h3>
 
-          <p>妨害名譽、詐欺、過失傷害、恐嚇、誣告、業務侵占等。<br><a class="experience-preview-case-link" href="/taoyuan-criminal-lawyer.html">了解桃園刑事律師服務、本人承辦方式與委任流程 →</a></p>
+          <p>妨害名譽、詐欺、過失傷害、恐嚇、誣告、業務侵占等。</p><div class="experience-preview-actions"><a class="experience-preview-case-link" href="/taoyuan-criminal-lawyer.html">刑事法律服務介紹 <span aria-hidden="true">→</span></a></div>
 
         </article>
 
@@ -1043,7 +1064,7 @@
 
           <h3>民事與家事案件</h3>
 
-          <p>侵權行為、不當得利、侵害配偶權、假扣押、借款返還、代墊款返還等。<br><a class="experience-preview-case-link" href="/taoyuan-traffic-accident-lawyer.html">了解桃園車禍律師服務、肇責賠償分析與調解協助 →</a><br><a class="experience-preview-case-link" href="/taoyuan-support-lawyer.html">了解桃園扶養費律師服務、子女與父母扶養爭議及委任流程 →</a></p>
+          <p>侵權行為、不當得利、侵害配偶權、假扣押、借款返還、代墊款返還等。</p><div class="experience-preview-actions"><a class="experience-preview-case-link" href="/taoyuan-traffic-accident-lawyer.html">車禍法律服務介紹 <span aria-hidden="true">→</span></a><a class="experience-preview-case-link" href="/taoyuan-support-lawyer.html">扶養費法律服務介紹 <span aria-hidden="true">→</span></a></div>
 
         </article>
 
@@ -1210,7 +1231,7 @@
 
 
 
-      <div class="filter-summary"><strong id="filter-count" aria-live="polite">共 112 篇文章</strong><span>可同時選擇法律主題與文章類型</span></div>
+      <div class="filter-summary"><strong id="filter-count" aria-live="polite">共 113 篇文章</strong><span>可同時選擇法律主題與文章類型</span></div>
 
     <p class="filter-empty" id="filter-empty" hidden>目前沒有符合這組條件的文章，請改選其他主題或文章類型。</p>
 
@@ -2764,6 +2785,13 @@
         </div><div class='article-footer'><span>法律知識</span><span>閱讀全文 →</span></div>
       </a>
 
+      <a href='article-113.html' class='article-card' data-cat='判決分析' data-topic='車禍求償'>
+        <div class='article-tag'>判決分析</div><div class='article-body'>
+          <div class='article-title'>車禍TFCC損傷可以賠多少？三角纖維軟骨複合體撕裂賠償金額｜11件法院判決分析</div>
+          <div class='article-excerpt'>鄧宇律師研究11件TFCC及三角纖維軟骨損傷相關車禍判決，整理判賠金額、精神慰撫金、勞動能力減損與傷勢因果關係爭議。</div>
+        </div><div class='article-footer'><span>判決分析</span><span>閱讀全文 →</span></div>
+      </a>
+
 
 
     </div>
@@ -3095,6 +3123,9 @@ render();
 
 </script>
 
+<button type="button" class="home-guide-trigger" aria-controls="home-guide" aria-expanded="false" hidden><span class="home-guide-icon" aria-hidden="true"><i></i><i></i><i></i></span>首頁導覽</button>
+<dialog id="home-guide" aria-labelledby="home-guide-title"><div class="home-guide-head"><strong id="home-guide-title">首頁導覽</strong><button class="home-guide-close" type="button" aria-label="關閉首頁導覽">×</button></div><ul class="home-guide-list"><li><a href="#homepage-title">回到首頁頂端 <span aria-hidden="true">↑</span></a></li><li><a href="#about">認識律師與諮詢方式 <span aria-hidden="true">→</span></a></li><li><a href="#experience-preview-title">案件類型與服務介紹 <span aria-hidden="true">→</span></a></li><li><a href="#lectures">講座與社群分享 <span aria-hidden="true">→</span></a></li><li><a href="#tools">免費法律工具 <span aria-hidden="true">→</span></a></li><li><a href="#articles">法律文章 <span aria-hidden="true">→</span></a></li><li><a href="#contact">免費法律諮詢 <span aria-hidden="true">→</span></a></li></ul></dialog>
+<script id="home-guide-v1-script">(function(){const trigger=document.querySelector('.home-guide-trigger'),dialog=document.querySelector('#home-guide');if(!dialog||!dialog.showModal)return;trigger.hidden=false;trigger.addEventListener('click',()=>{dialog.showModal();trigger.setAttribute('aria-expanded','true');dialog.querySelector('.home-guide-close').focus()});dialog.querySelector('.home-guide-close').addEventListener('click',()=>dialog.close());dialog.addEventListener('close',()=>{trigger.setAttribute('aria-expanded','false');if(trigger.offsetWidth)trigger.focus({preventScroll:true})});dialog.addEventListener('click',e=>{const a=e.target.closest('a');if(a){dialog.close();return}if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientY<r.top||e.clientY>r.bottom||e.clientX<r.left||e.clientX>r.right)dialog.close()}});matchMedia('(min-width:1001px)').addEventListener('change',e=>{if(e.matches&&dialog.open)dialog.close()})})();</script>
 </body>
 
 </html>
